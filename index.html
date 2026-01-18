@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MotoBiała - Serwisy Samochodowe</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #e63946;
+            --dark: #1d3557;
+            --light: #f1faee;
+            --gray: #f8f9fa;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            background-color: var(--gray);
+            color: var(--dark);
+        }
+
+        header {
+            background-color: var(--dark);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        .search-container {
+            padding: 15px;
+            background: white;
+            margin-bottom: 10px;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 25px;
+            box-sizing: border-box;
+            font-size: 16px;
+        }
+
+        .workshop-card {
+            background: white;
+            margin: 10px;
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .workshop-card h3 {
+            margin: 0 0 10px 0;
+            color: var(--primary);
+        }
+
+        .info {
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+
+        .distance {
+            color: #666;
+            font-weight: bold;
+            font-size: 13px;
+        }
+
+        .actions {
+            display: flex;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .btn {
+            flex: 1;
+            padding: 10px;
+            text-align: center;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .btn-call { background: var(--primary); color: white; }
+        .btn-map { background: var(--dark); color: white; }
+
+        .tag {
+            display: inline-block;
+            background: #e1e8f0;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 11px;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h2><i class="fas fa-car"></i> MotoBiała</h2>
+    <small>Serwisy w Białej Podlaskiej (+30km)</small>
+</header>
+
+<div class="search-container">
+    <input type="text" placeholder="Szukaj mechanika lub usługi...">
+</div>
+
+<div class="workshop-card">
+    <h3>Zamel Serwis</h3>
+    <div class="info"><i class="fas fa-map-marker-alt"></i> ul. Słowackiego 1, Biała Podlaska</div>
+    <div class="info"><i class="fas fa-tools"></i> <span class="tag">Mechanika</span> <span class="tag">Instalacje LPG</span></div>
+    <div class="distance">Odległość: 0.5 km</div>
+    <div class="actions">
+        <a href="tel:509905668" class="btn btn-call"><i class="fas fa-phone"></i> Zadzwoń</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Zamel+Serwis+Biała+Podlaska" class="btn btn-map">Mapa</a>
+    </div>
+</div>
+
+<div class="workshop-card">
+    <h3>Bosch Car Service Mirex</h3>
+    <div class="info"><i class="fas fa-map-marker-alt"></i> ul. Brzeska 111, Biała Podlaska</div>
+    <div class="info"><i class="fas fa-tools"></i> <span class="tag">Diagnostyka</span> <span class="tag">Serwis Bosch</span></div>
+    <div class="distance">Odległość: 1.2 km</div>
+    <div class="actions">
+        <a href="tel:833424121" class="btn btn-call"><i class="fas fa-phone"></i> Zadzwoń</a>
+        <a href="#" class="btn btn-map">Mapa</a>
+    </div>
+</div>
+
+<div class="workshop-card">
+    <h3>SKK AUTO</h3>
+    <div class="info"><i class="fas fa-map-marker-alt"></i> ul. Brzeska 57, Biała Podlaska</div>
+    <div class="info"><i class="fas fa-tools"></i> <span class="tag">Szybkie terminy</span> <span class="tag">Klimatyzacja</span></div>
+    <div class="distance">Odległość: 0.8 km</div>
+    <div class="actions">
+        <a href="tel:123456789" class="btn btn-call"><i class="fas fa-phone"></i> Zadzwoń</a>
+        <a href="#" class="btn btn-map">Mapa</a>
+    </div>
+</div>
+
+<div class="workshop-card">
+    <h3>RAD TRANS (Międzyrzec Podl.)</h3>
+    <div class="info"><i class="fas fa-map-marker-alt"></i> ul. Radzyńska 4, Międzyrzec Podlaski</div>
+    <div class="info"><i class="fas fa-tools"></i> <span class="tag">Mechanika</span> <span class="tag">~25km od Białej</span></div>
+    <div class="distance">Odległość: 26 km</div>
+    <div class="actions">
+        <a href="tel:530162162" class="btn btn-call"><i class="fas fa-phone"></i> Zadzwoń</a>
+        <a href="#" class="btn btn-map">Mapa</a>
+    </div>
+</div>
+
+</body>
+</html>
